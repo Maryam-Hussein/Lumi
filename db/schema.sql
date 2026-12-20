@@ -8,6 +8,7 @@
     tactile_sensitivity      INTEGER NOT NULL DEFAULT 3 CHECK (tactile_sensitivity BETWEEN 1 AND 5),
     auditory_profile         TEXT NOT NULL DEFAULT 'TYPICAL', -- HYPO | TYPICAL | HYPER
     visual_profile           TEXT NOT NULL DEFAULT 'TYPICAL', -- HYPO | TYPICAL | HYPER
+    tactile_profile          TEXT NOT NULL DEFAULT 'TYPICAL', -- HYPO | TYPICAL | HYPER
     preferred_pace           TEXT NOT NULL DEFAULT 'NORMAL',  -- SLOW | NORMAL | FAST
     audio_volume_pct         INTEGER NOT NULL DEFAULT 60 CHECK (audio_volume_pct BETWEEN 0 AND 100),
     max_brightness_pct       INTEGER NOT NULL DEFAULT 70 CHECK (max_brightness_pct BETWEEN 10 AND 100),
